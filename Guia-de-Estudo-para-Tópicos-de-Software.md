@@ -15,7 +15,7 @@ Entender o conceito das pirâmides de testes, como aplicá-las em um projeto e a
 3. Níveis de Testes
 * **Testes Unitários:** Foco na validação de funções e métodos isolados.
 * **Testes de Integração:** Validar como os componentes do sistema interagem entre si.
-* * Testes de Sistema (E2E): Garantir que o sistema como um todo funciona corretamente do ponto de vista do usuário final.
+* ** Testes de Sistema (E2E):** Garantir que o sistema como um todo funciona corretamente do ponto de vista do usuário final.
 4. Ferramentas Populares
 * Testes Unitários: JUnit, Mocha, Jest.
 * Testes de Integração: TestContainers, Postman, WireMock.
